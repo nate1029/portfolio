@@ -732,7 +732,29 @@ a.cs-media { text-decoration: none; }
   font-size: 18px;
   line-height: 1.2;
   margin: 8px 0 4px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
 }
+
+.role-logo {
+  height: 26px;
+  width: auto;
+  max-width: 56px;
+  object-fit: contain;
+  flex-shrink: 0;
+  border-radius: 4px;
+}
+[data-theme="dark"] .role-logo { filter: brightness(1.15); }
+
+.role-title a {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: inherit;
+  text-decoration: none;
+}
+.role-title a:hover { text-decoration: underline; }
 
 .role-date {
   font-family: var(--mono);
