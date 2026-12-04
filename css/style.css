@@ -387,7 +387,7 @@ main > * > *, footer > * { pointer-events: auto; }
   will-change: transform;
 }
 
-.proof:hover { box-shadow: 10px 10px 0 var(--shadow-h); }
+.proof:hover { transform: translateY(-3px); box-shadow: 10px 10px 0 var(--shadow-h); }
 
 .proof-kicker {
   font-family: var(--mono);
@@ -526,7 +526,7 @@ a.cs-media { text-decoration: none; }
   will-change: transform;
 }
 
-.cs:hover { box-shadow: 10px 10px 0 var(--shadow-h); }
+.cs:hover { transform: translateY(-3px); box-shadow: 10px 10px 0 var(--shadow-h); }
 
 .cs.hidden { display: none; }
 
@@ -716,6 +716,11 @@ a.cs-media { text-decoration: none; }
   border: 1.5px solid var(--ink);
   box-shadow: 6px 6px 0 var(--shadow);
   padding: 22px 24px 26px;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+.role-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 8px 10px 0 var(--shadow);
 }
 
 .role-kicker {
