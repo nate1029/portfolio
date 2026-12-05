@@ -92,13 +92,7 @@ if (canHover && !reduced) {
   });
 
   function warpX(x, y) {
-    const dx = x - soft.x;
-    const dy = y - soft.y;
-    const d = Math.hypot(dx, dy);
-    if (d > RADIUS || d === 0) return [x, y];
-    const t = 1 - d / RADIUS;
-    const k = t * t * (3 - 2 * t) * PUSH * warpDir;
-    return [x + (dx / d) * k, y + (dy / d) * k];
+    return [x, y];
   }
 
   function smoothLine(pts) {
