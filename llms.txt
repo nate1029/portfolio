@@ -33,7 +33,7 @@ GitHub: https://github.com/nate1029
 
 - AI/ML Lead, GDG on Campus SVIT, Vasad (Sep 2025 to present); organized 20+ tech events and hackathons
 - Volunteer, GDG Baroda & AWS Community Vadodara: community days, fests, developer meetups; podcast host for AWS Vadodara
-- Founder, AppDice: freelance app development and automation (May 2025 to present)
+- Founder, AppDice (https://www.appdice.tech/): freelance app development and automation (May 2025 to present)
 - Host, No Doubt podcast: 25+ episodes, live community events
 - Public Relations Chair, Rotary International (Jun 2026 to present)
 - 2× national hackathon winner: Open-R Hackathon 1st place (2025), plus one more
