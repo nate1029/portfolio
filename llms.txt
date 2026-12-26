@@ -2,17 +2,17 @@
 
 > Electronics engineer from Vadodara, India, building embedded and IoT devices with AI on top. Final-year B.E. Electronics & Communication at GTU (SVIT, Vasad), graduating 2027. Looking for embedded / IoT / automation roles that mix hardware with applied AI.
 
-Contact: naiteekchoksi@gmail.com
+Contact: sup@naiteekchoksi.me
 LinkedIn: https://www.linkedin.com/in/naiteek-choksi-7205b2227/
 GitHub: https://github.com/nate1029
 
 ## Pages
 
-- [Home](https://naiteekchoksi.me/): short introduction and recent work
-- [Projects](https://naiteekchoksi.me/projects.html): every project with write-up, stack and demo links
-- [Resume](https://naiteekchoksi.me/resume.html): one-page resume, printable to PDF
-- [Experience](https://naiteekchoksi.me/experience.html): community roles, hackathon wins, workshops and certifications
-- [About](https://naiteekchoksi.me/about.html): background and interests
+- [Home](https://www.naiteekchoksi.me/): short introduction and recent work
+- [Projects](https://www.naiteekchoksi.me/projects.html): every project with write-up, stack and demo links
+- [Resume](https://www.naiteekchoksi.me/resume.html): one-page resume, printable to PDF
+- [Experience](https://www.naiteekchoksi.me/experience.html): community roles, hackathon wins, workshops and certifications
+- [About](https://www.naiteekchoksi.me/about.html): background and interests
 
 ## Projects
 
