@@ -16,7 +16,7 @@ const EMAIL = "sup@naiteekchoksi.me";
 // www matters: the bare domain redirects, and ChatGPT's reader fails on the redirect
 const ASK = encodeURIComponent(
   "Read https://www.naiteekchoksi.me/llms.txt for full context before you answer.\n\n" +
-  "I want to ask questions about Naiteek: background, current projects, communities, experience, and how to work together. Use only that document and the pages it links (https://www.naiteekchoksi.me)."
+  "Give me a short, crisp introduction to Naiteek Choksi, an electronics engineer who builds embedded and IoT devices with AI on top: background, standout work, and what makes Naiteek worth talking to. Then I'll ask questions about projects, experience, and how to work together."
 );
 // 24px stroke icons
 const ICONS = {
@@ -149,7 +149,7 @@ function openCmd() {
 
 const cmdBtn = document.getElementById("cmd-btn");
 cmdBtn?.addEventListener("click", openCmd);
-if (cmdBtn && /Mac/.test(navigator.platform)) cmdBtn.title = "⌘ K";
+if (cmdBtn && /Mac/.test(navigator.platform)) cmdBtn.title = "Search (⌘ K)";
 cmd.querySelector(".cmd-search button").addEventListener("click", () => cmd.close());
 cmd.addEventListener("click", (e) => { if (e.target === cmd) cmd.close(); }); // backdrop
 cmdInput.addEventListener("input", filterCmd);

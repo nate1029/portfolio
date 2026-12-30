@@ -150,22 +150,29 @@ main > * > *, footer > * { pointer-events: auto; }
 }
 
 .cmd-btn {
+  position: relative;
   display: inline-flex;
   align-items: center;
-  gap: 4px;
-  font: 600 12px/1 var(--sans);
-  color: var(--ink);
-  background: rgba(243, 240, 231, 0.1);
-  border: 1px solid rgba(243, 240, 231, 0.28);
-  border-radius: 7px;
-  box-shadow: 0 1.5px 0 rgba(0, 0, 0, 0.35);
-  padding: 6px 9px;
-  margin-left: 10px;
+  gap: 3px;
+  height: 27px; /* same as the nav links */
+  padding: 0 16px 0 14px;
+  margin-left: 18px; /* a tool, not a sixth nav link */
+  font: 400 15px/1 var(--sans); /* K as tall as the icons */
+  color: var(--muted);
+  background: var(--card);
+  border: 1px solid var(--hairline);
+  border-radius: 99px;
   cursor: pointer;
+  transition: color 0.2s, border-color 0.2s;
 }
-.cmd-btn svg { width: 13px; height: 13px; fill: none; stroke: currentColor; stroke-width: 2.2; }
-.cmd-btn:hover { background: rgba(243, 240, 231, 0.2); }
-.cmd-btn:active { transform: translateY(1.5px); box-shadow: none; }
+.cmd-btn::after { content: ""; position: absolute; inset: -8px -6px; } /* bigger tap area */
+.cmd-btn svg { width: 13px; height: 13px; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+.cmd-btn:hover { color: var(--ink); border-color: rgba(243, 240, 231, 0.42); }
+.cmd-btn:active { opacity: 0.8; }
+@media (hover: none) {
+  .cmd-btn { padding: 0 14px; }
+  .cmd-btn :is(svg + svg, span) { display: none; } /* no shortcut keys on touch */
+}
 
 /* ---------- command menu, Spotlight-style (built by main.js) ---------- */
 
@@ -1180,7 +1187,7 @@ footer { padding: 90px 6vw 34px; overflow: hidden; }
     padding-bottom: env(safe-area-inset-bottom);
   }
   .topbar nav a { flex: 1; text-align: center; font-size: 11px; padding: 17px 0 15px; }
-  .cmd-btn { position: fixed; top: 9px; right: 16px; margin: 0; padding: 9px 12px; }
+  .cmd-btn { position: fixed; top: 11px; right: 16px; margin: 0; height: 30px; }
 
   /* hero */
   .cover { min-height: 0; padding: 86px 5vw 0; justify-content: flex-start; }

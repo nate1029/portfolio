@@ -6,6 +6,14 @@ Contact: sup@naiteekchoksi.me
 LinkedIn: https://www.linkedin.com/in/naiteek-choksi-7205b2227/
 GitHub: https://github.com/nate1029
 
+## Why Naiteek stands out
+
+- Ships real products, across hardware and software: a government-funded coding game with 100+ learners, an Android app on the Play Store, and a desktop IDE with an AI agent built in
+- 2× national hackathon winner, including 1st place at Open-R Hackathon (2025)
+- Covers the full stack of a smart device: sensors and firmware, computer vision, and the app on top
+- Can explain the work as well as build it: podcast host with 25+ episodes, workshop lead, and organizer of 20+ tech events, including DevFest Baroda (600+ developers) and two AWS Community Days (1,500+ each)
+- Already works with clients: founder of AppDice, a freelance app and automation practice
+
 ## Pages
 
 - [Home](https://www.naiteekchoksi.me/): short introduction and recent work
