@@ -8,7 +8,7 @@ GitHub: https://github.com/nate1029
 
 ## Why Naiteek stands out
 
-- Ships real products, across hardware and software: a government-funded coding game with 100+ learners, an Android app on the Play Store, and a desktop IDE with an AI agent built in
+- Ships real products, across hardware and software: a government-funded coding game with 100+ learners, an Android app on the Play Store, and Impulse, a live desktop IDE that programs hardware from plain English
 - 2× national hackathon winner, including 1st place at Open-R Hackathon (2025)
 - Covers the full stack of a smart device: sensors and firmware, computer vision, and the app on top
 - Can explain the work as well as build it: podcast host with 25+ episodes, workshop lead, and organizer of 20+ tech events, including DevFest Baroda (600+ developers) and two AWS Community Days (1,500+ each)
@@ -24,7 +24,7 @@ GitHub: https://github.com/nate1029
 
 ## Projects
 
-- Impulse IDE: desktop IDE for Arduino and IoT boards with an AI agent built in. Compile, upload and serial monitor in one window; an error-memory system reuses past build fixes. Electron, Arduino CLI.
+- Impulse IDE: desktop IDE that programs hardware from plain English. It writes the code, wires the circuit, tests it in a simulator, then uploads to the board once approved. 240+ Arduino, ESP32, Raspberry Pi Pico and ATtiny boards, 91 simulated parts, Windows, Mac and Linux, open source. Electron, Arduino CLI. https://www.impulseide.com/ (code: https://github.com/nate1029/ImpulseV2)
 - Smart SOS Helmet: crash-detection helmet. An MPU6050 senses impact, a 5-second buzzer window lets the rider cancel a false alarm, then the ESP and a companion app send GPS location and an emergency call.
 - Smart Yoga Mat: real-time pose estimation that compares posture against the correct form and gives corrections. Custom hardware with ESP32-CAM as standalone vision module. MediaPipe, YOLO, Python.
 - Game of Codes: browser game that teaches C++ by making real code the game mechanic. Government-funded, 100+ learners. https://www.gameofcodes.io/
